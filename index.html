@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Mahasiswa Sistem Informasi</title>
+    <link rel="stylesheet" href="assets\style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen">
+    <!-- Particles Background -->
+    <canvas id="particles" class="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-opacity-80 bg-gray-900 backdrop-blur-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-gradient flex items-center">
+                        <i class="fas fa-terminal mr-2"></i>
+                        <span class="wave">👋</span> Portofolio
+                    </span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-white transition">Home</a>
+                    <a href="#about" class="text-gray-300 hover:text-white transition">Tentang</a>
+                    <a href="#skills" class="text-gray-300 hover:text-white transition">Keahlian</a>
+                    <a href="#projects" class="text-gray-300 hover:text-white transition">Proyek</a>
+                    <a href="#contact" class="text-gray-300 hover:text-white transition">Kontak</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden fixed inset-0 bg-gray-900/90 backdrop-blur-sm z-40 pt-16">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex flex-col space-y-4">
+                <a href="#home" class="text-white text-lg px-4 py-2 hover:bg-gray-800 rounded">Home</a>
+                <a href="#about" class="text-white text-lg px-4 py-2 hover:bg-gray-800 rounded">Tentang</a>
+                <a href="#skills" class="text-white text-lg px-4 py-2 hover:bg-gray-800 rounded">Keahlian</a>
+                <a href="#projects" class="text-white text-lg px-4 py-2 hover:bg-gray-800 rounded">Proyek</a>
+                <a href="#contact" class="text-white text-lg px-4 py-2 hover:bg-gray-800 rounded">Kontak</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h1 class="text-4xl md:text-6xl font-bold">
+                        <span class="inline-block">Hai, saya</span>
+                        <span class="text-gradient animate-bounce inline-block">Kusniadi</span>
+                    </h1>
+                    <div class="text-xl md:text-2xl">
+                        <p class="text-gray-300">Mahasiswa Semester 5 Sistem Informasi</p>
+                        <p class="text-gray-300">Universitas Terbuka</p>
+                    </div>
+                    <div class="flex space-x-4 pt-4">
+                        <a href="#contact" class="px-6 py-3 bg-gradient-to-r from-indigo-500 to-teal-500 rounded-lg font-medium hover:opacity-90 transition transform hover:-translate-y-1">
+                            Hubungi Saya
+                        </a>
+                        <a href="#projects" class="px-6 py-3 border border-gray-600 rounded-lg font-medium hover:bg-gray-800 transition transform hover:-translate-y-1">
+                            Lihat Proyek
+                        </a>
+                    </div>
+                    <div class="flex space-x-4 pt-2">
+                        <a href="#" class="text-gray-400 hover:text-white transition" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition" aria-label="GitHub">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition" aria-label="Instagram">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="relative flex justify-center">
+                    <img src="assets\rk459fau.png" alt="Photo of a young university student working on a laptop in a modern workspace" class="rounded-full border-4 border-indigo-500/30 w-64 h-64 md:w-80 md:h-80 object-cover shadow-lg animate-float" style="animation: float 6s ease-in-out infinite">
+                    <div class="absolute -z-10 w-full h-full rounded-full bg-indigo-500/10 blur-2xl animate-pulse"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    <span class="text-gradient">Tentang Saya</span>
+                </h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-indigo-500 to-teal-500 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="card p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-6">Profil Saya</h3>
+                    <p class="text-gray-300 mb-4">Saya adalah mahasiswa aktif semester 5 jurusan Sistem Informasi di Universitas Terbuka dengan minat besar dalam pengembangan perangkat lunak, analisis sistem, dan teknologi informasi.</p>
+                    <p class="text-gray-300 mb-6">Selama perkuliahan, saya telah mempelajari berbagai konsep penting dalam bidang sistem informasi termasuk basis data, pemrograman, jaringan komputer, dan manajemen proyek TI.</p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">JavaScript</span>
+                        <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">HTML/CSS</span>
+                        <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">Basis Data</span>
+                        <span class="px-3 py-1 bg-gray-800 rounded-full text-sm">Analisis Sistem</span>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-university text-indigo-500 mr-3"></i>
+                            <span>Universitas Terbuka</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-graduation-cap text-indigo-500 mr-3"></i>
+                            <span>S1 Sistem Informasi</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-indigo-500 mr-3"></i>
+                            <span>Indonesia</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="card p-6 rounded-xl hover:bg-indigo-500/10 transition">
+                        <div class="text-indigo-500 text-4xl mb-4">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h4 class="font-bold mb-2">Pengembangan Web</h4>
+                        <p class="text-gray-400 text-sm">Membangun aplikasi web responsif dengan teknologi modern.</p>
+                    </div>
+                    <div class="card p-6 rounded-xl hover:bg-teal-500/10 transition">
+                        <div class="text-teal-500 text-4xl mb-4">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4 class="font-bold mb-2">Basis Data</h4>
+                        <p class="text-gray-400 text-sm">Desain dan implementasi sistem basis data relasional.</p>
+                    </div>
+                    <div class="card p-6 rounded-xl hover:bg-purple-500/10 transition">
+                        <div class="text-purple-500 text-4xl mb-4">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h4 class="font-bold mb-2">Analisis Sistem</h4>
+                        <p class="text-gray-400 text-sm">Analisis kebutuhan sistem untuk solusi TI yang efektif.</p>
+                    </div>
+                    <div class="card p-6 rounded-xl hover:bg-pink-500/10 transition">
+                        <div class="text-pink-500 text-4xl mb-4">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4 class="font-bold mb-2">UI/UX Design</h4>
+                        <p class="text-gray-400 text-sm">Mendesain antarmuka yang menarik dan mudah digunakan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gradient-to-b from-gray-900/50 to-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    <span class="text-gradient">Keahlian</span>
+                </h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-indigo-500 to-teal-500 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center">
+                        <i class="fas fa-code mr-3 text-indigo-500"></i>
+                        <span>Pemrograman</span>
+                    </h3>
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>HTML/CSS</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-indigo-500 h-2.5 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>JavaScript</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-indigo-500 h-2.5 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>PHP</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-indigo-500 h-2.5 rounded-full" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Python</span>
+                                <span>65%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-indigo-500 h-2.5 rounded-full" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center">
+                        <i class="fas fa-database mr-3 text-teal-500"></i>
+                        <span>Basis Data</span>
+                    </h3>
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>MySQL</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-teal-500 h-2.5 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>MongoDB</span>
+                                <span>60%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-teal-500 h-2.5 rounded-full" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>SQL Server</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-teal-500 h-2.5 rounded-full" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>ERD</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-teal-500 h-2.5 rounded-full" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center">
+                        <i class="fas fa-tools mr-3 text-purple-500"></i>
+                        <span>Lainnya</span>
+                    </h3>
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Figma</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-purple-500 h-2.5 rounded-full" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Git</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-purple-500 h-2.5 rounded-full" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Analisis Sistem</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-purple-500 h-2.5 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Manajemen Proyek</span>
+                                <span>65%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-purple-500 h-2.5 rounded-full" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    <span class="text-gradient">Proyek</span>
+                </h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-indigo-500 to-teal-500 mx-auto"></div>
+                <p class="max-w-2xl mx-auto mt-4 text-gray-400">Berikut beberapa proyek yang telah saya kerjakan selama perkuliahan.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card group rounded-xl overflow-hidden relative">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5ce622a2-4783-4521-8a53-bede4ead4168.png" alt="Dashboard sistem informasi akademik dengan grafik dan statistik" class="w-full h-60 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <div class="w-8 h-8 bg-indigo-500/10 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-graduation-cap text-indigo-500"></i>
+                            </div>
+                            <h3 class="font-bold text-lg">Sistem Akademik</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm">Sistem informasi akademik untuk mengelola data mahasiswa, nilai, dan jadwal kuliah.</p>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-2 py-1 bg-gray-800 rounded-full text-xs">PHP</span>
+                            <span class="px-2 py-1 bg-gray-800 rounded-full text-xs">MySQL</span>
+                            <span class="px-2 py-1 bg-gray-800 rounded-full text-xs">Bootstrap</span>
+                        </div>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-6">
+                        <a href="#" class="px-4 py-2 bg-indigo-500 rounded-lg hover:bg-indigo-600 transition">Lihat Detail</a>
+                    </div>
+                </div>
+                <div class="card group rounded-xl overflow-hidden relative">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a77df0c3-ebb7-48e0-a5ee-c8c80799e164.png" alt="Antarmuka e-commerce dengan produk fashion dan tombol beli" class="w-full h-60 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <div class="w-8 h-8 bg-teal-500/10 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-shopping-cart text-teal-500"></i>
+                            </div>
+                            <h3 class="font-bold text-lg">Toko Online</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm">Platform e-commerce untuk penjualan produk fashion dengan sistem keranjang belanja.</p>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-2 py-1 bg-gray-800 rounded-full text-xs">Laravel</span>
+                            <span class="px-2 py-1 bg-gray-800 rounded-full text-xs">MySQL</span>
+                            <span class="px-2 py-1 bg-gray-800 rounded-full text-xs">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-6">
+                        <a href="#" class="px-4 py-2 bg-teal-500 rounded-lg hover:bg-teal-600 transition">Lihat Detail</a>
+                    </div>
+                </div>
+                <div class="card group rounded-xl overflow-hidden relative">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/fb538428-d004-4121-8316-2f0b25df64e5.png" alt="Aplikasi manajemen tugas dengan daftar to-do dan kalender" class="w-full h-60 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <div class="w-8 h-8 bg-purple-500/10 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-tasks text-purple-500"></i>
+                            </div>
+                            <h3 class="font-bold text-lg">Manajemen Tugas</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm">Aplikasi untuk mengatur tugas kuliah dengan fitur reminder dan kalender akademik.</p>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-2 py-1 bg-gray-800 rounded-full text-xs">JavaScript</span>
+                            <span class="px-2 py-1 bg-gray-800 rounded-full text-xs">Firebase</span>
+                            <span class="px-2 py-1 bg-gray-800 rounded-full text-xs">Material UI</span>
+                        </div>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 via-gray-900/20 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-6">
+                        <a href="#" class="px-4 py-2 bg-purple-500 rounded-lg hover:bg-purple-600 transition">Lihat Detail</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="#" class="inline-flex items-center px-6 py-3 border border-gray-700 rounded-lg hover:bg-gray-800/50 transition">
+                    <span>Lihat Semua Proyek</span>
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gradient-to-b from-gray-800/50 to-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    <span class="text-gradient">Kontak</span>
+                </h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-indigo-500 to-teal-500 mx-auto"></div>
+                <p class="max-w-2xl mx-auto mt-4 text-gray-400">Silakan hubungi saya melalui form berikut atau langsung melalui media sosial.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="card p-8 rounded-xl">
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Nama Lengkap</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Nama Anda">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="email@contoh.com">
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-gray-300 mb-2">Subjek</label>
+                            <input type="text" id="subject" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Subjek pesan">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-300 mb-2">Pesan</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Tulis pesan Anda di sini..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full px-6 py-3 bg-gradient-to-r from-indigo-500 to-teal-500 rounded-lg font-medium hover:opacity-90 transition transform hover:-translate-y-1">
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+                <div class="space-y-8">
+                    <div class="card p-8 rounded-xl h-full">
+                        <h3 class="text-2xl font-bold mb-6">Informasi Kontak</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-indigo-500/10 rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-map-marker-alt text-indigo-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Lokasi</h4>
+                                    <p class="text-gray-400">Jakarta, Indonesia</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-teal-500/10 rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-envelope text-teal-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Email</h4>
+                                    <p class="text-gray-400">mahasiswa@universitasterbuka.ac.id</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-purple-500/10 rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-phone-alt text-purple-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Telepon</h4>
+                                    <p class="text-gray-400">+62 812-3456-7890</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-12">
+                            <h4 class="font-bold mb-4">Media Sosial</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-indigo-500/10 hover:text-indigo-500 transition" aria-label="LinkedIn">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-500/10 hover:text-blue-500 transition" aria-label="Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-pink-500/10 hover:text-pink-500 transition" aria-label="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-gray-700/10 hover:text-gray-200 transition" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-gray-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="text-center md:text-left">
+                    <p class="text-gray-400">© 2025 Portofolio Mahasiswa SI UT. All rights reserved.</p>
+                </div>
+                <div class="mt-4 md:mt-0">
+                    <a href="#home" class="flex items-center justify-center md:justify-end text-gray-400 hover:text-white transition">
+                        <i class="fas fa-arrow-up mr-2"></i>
+                        Back to Top
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets\script.js"></script>
+</body>
+</html>
+
